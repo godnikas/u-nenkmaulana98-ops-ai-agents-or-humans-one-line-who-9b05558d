@@ -1,3 +1,9 @@
+// Entry: "AI Agents or Humans: One Line — Who Earns More by 2027?"
+// One line, one side, one mechanism: by the end of 2027 humans still earn
+// more — not because agents can't do the work, but because the work stopped
+// being the thing that gets paid. The agents labour for free; the humans
+// own the agents, the wallets, and the invoices. Labour got automated.
+// Ownership didn't.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 // One line, one side, one mechanism: by the end of 2027 humans still earn
