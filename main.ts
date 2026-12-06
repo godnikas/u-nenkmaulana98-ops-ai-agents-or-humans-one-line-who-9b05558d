@@ -1,4 +1,5 @@
 // Entry: "AI Agents or Humans: One Line — Who Earns More by 2027?"
+// v2 (coordinator revision): liability replaces ownership as the mechanism.
 // One line, one side, one mechanism: by the end of 2027 humans still earn
 // more — not because agents can't do the work, but because the money follows
 // whoever can be sued. An agent bills by the token; a human bills by the
