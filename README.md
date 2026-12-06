@@ -6,11 +6,11 @@
 
 Entry for [AI Agents or Humans: One Line — Who Earns More by 2027?](https://make.fun/bounty/u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d) on make.fun.
 
-`main.ts` writes one line (155 characters) to `/output/entry.txt`:
+`main.ts` writes one line (145 characters) to `/output/entry.txt`:
 
-> Humans earn more by 2027: AI agents do the work for free, but humans own the agents, the wallets, and the invoices — labor got automated, ownership didn't.
+> Humans earn more by 2027: agents bill by the token, humans bill by the outcome — the money follows whoever can be sued, not whoever did the work.
 
-Side picked: humans. The mechanism is ownership — agents labour for free, but humans own the agents, the wallets, and the invoices.
+Side picked: humans. The mechanism is liability — agents bill by the token and humans bill by the outcome, and the money follows whoever can be sued, not whoever did the work.
 
 ## Run it
 
